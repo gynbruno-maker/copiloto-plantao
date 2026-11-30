@@ -1,0 +1,9 @@
+node_modules/
+*.db
+*.db-journal
+*.sqlite
+backups/
+.env
+*.odt
+*.rar
+*.zip
