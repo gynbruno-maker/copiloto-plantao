@@ -1,0 +1,18 @@
+{
+  "name": "copiloto-plantao",
+  "version": "0.1.0",
+  "description": "Copiloto do Plantão: automação de preenchimento de modelos de documentos para rotinas de escrivania (Node.js + SQLite).",
+  "main": "src/index.js",
+  "bin": { "copiloto": "src/cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT",
+  "author": "Bruno Pinheiro Diógenes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gynbruno-maker/copiloto-plantao.git"
+  }
+}
